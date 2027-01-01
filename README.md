@@ -1,10 +1,13 @@
-# YouTube Recommendation Frequency Blocker
+# Recommendation Frequency Blocker for YouTube™
 
 A Chrome extension that hides videos from the YouTube **home feed** once they
 have been recommended more times than a threshold you choose.
 
 Everything stays on your machine. The extension makes no network requests and
-contains no analytics.
+contains no analytics. See [PRIVACY.md](PRIVACY.md).
+
+YouTube is a trademark of Google LLC. This project is not affiliated with or
+endorsed by Google.
 
 ## Installing locally
 
@@ -49,7 +52,6 @@ home.
 ```sh
 sh tests/run.sh        # run the unit tests
 sh tools/lint.sh       # static checks: syntax, manifest, message plumbing
-python3 tools/make_icons.py   # regenerate icons/
 ```
 
 ### Tests
@@ -79,7 +81,7 @@ content.js               counting, hiding, and the on-thumbnail buttons
 background.js            service worker: storage, settings, broadcasts
 popup.html / popup.js    the toolbar popup
 allowlist-manager.*      the allowlist window
-icons/                   generated PNGs
+icons/                   extension icons
 tests/                   unit tests and their runner
-tools/                   icon generator and packaging script
+tools/                   lint script
 ```
