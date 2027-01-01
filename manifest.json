@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "YouTube Recommendation Frequency Blocker",
+  "name": "Recommendation Frequency Blocker for YouTube™",
   "version": "1.0",
-  "description": "Hide YouTube videos that appear too often in recommendations.",
+  "description": "Hide videos that keep reappearing in your YouTube home feed, after a number of appearances you choose.",
 
   "icons": {
     "16": "icons/icon16.png",
@@ -21,7 +21,7 @@
 
   "action": {
     "default_popup": "popup.html",
-    "default_title": "YouTube Recommendation Blocker",
+    "default_title": "Recommendation Frequency Blocker for YouTube™",
     "default_icon": {
       "16": "icons/icon16.png",
       "32": "icons/icon32.png",
